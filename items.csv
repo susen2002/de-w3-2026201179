@@ -1,0 +1,9 @@
+item_id,item_name,category,base_price
+ITM-01,Əsas paket,onlayn_kurs,25.0
+ITM-02,Standart paket,onlayn_kurs,45.0
+ITM-03,Pro paket,onlayn_kurs,80.0
+ITM-04,Aylıq abunə,onlayn_kurs,60.0
+ITM-05,İllik abunə,onlayn_kurs,450.0
+ITM-06,Əlavə sessiya,onlayn_kurs,15.0
+ITM-07,Arxivləşdirilmiş xidmət,onlayn_kurs,30.0
+ITM-08,Promo kupon,onlayn_kurs,10.0
